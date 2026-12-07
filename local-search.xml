@@ -1,5 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
+<!-- hexo post /2026/12/06/rebuttal/ -->
+  <entry>
+    <title>Rebuttal回复总结</title><link href="/2026/12/06/rebuttal/"/><url>/2026/12/06/rebuttal/</url>
+    <content type="html"><![CDATA[<p>Rebuttal有一个非常重要的前提条件就是，理解对审稿人提出的问题。如果问题都没能理解对，后面回答的再完美也是无用功。最直接有效的方法是把对每个审稿人的问题理解都先自己复述或者是写下来一遍，然后再体会这个问题是想问什么想表达什么，最后总结出这个问题的核心。总结出每个问题的核心之后，再对每个问题进行分门别类，相同或类似的问题可以放在一个回答里进行回复。<br><br>一开始写回复先不要在意字符或字数限制，确保把问题回复好了，再根据字符数&#x2F;字数要求去精简回答。精简的时候，原本回答的意味&#x2F;意思，态度&#x2F;语气不要变化，仅仅是字符减少了。如果实在超字符，可以看看同义词替换或者是换下句式。如果字符足够，可以从审稿人的角度出发，考虑怎么展示回答会更好，例如对于实验结果，可以做一个表格，这样肯定会比文字形式看起来舒服直观。<br><br>在回答好每一个问题之后，就可以把精力着重于审稿人重点关心的问题之上了。因为有的审稿人虽然可能提出了好几个问题，但是他们对于该论文的核心疑问可能就一两个。<br><br>剩下的是一些比较杂碎的信息。<br></p>
+<ol>
+<li>个人感觉rebuttal会比论文的写作，更需要英语母语speaker，有点和审稿人面对面交流沟通的感觉。</li>
+<li>对于比较不好回答的，例如我方法的claim是transport before matching，但是审稿人提问的是，“所提出的方法是否仅仅是一个特征增强？”。对于这种问题，不要去回答yes or no，这样会陷入自证。 一种好的做法是重新阐述我们做法的创新之处和核心之处。这里有点类似于外交部总会遇到一些挑刺的问题，本身这种问题就不是想要得到一个回答的，而外交部的做法也不是直接回答该问题，而是重申立场之类的。<br>如果确实是有疏忽的，首先阐述疏忽了什么内容，然后道歉（we apologize this omission.)，然后重新说明对应的内容，最后承诺会在revision或者是final paper补上。</li>
+<li>Rebuttal也有一些比较通常用的格式模板，W表示Weakness的缩写，Q表示Question的缩写；Response to Reviewer 序号(审稿人id)，这一般可以作为标题，方便审稿人看自己是哪个回复。如下图：<br><br><img src="/img/article/Rebuttal%E5%9B%9E%E5%A4%8D%E6%80%BB%E7%BB%93/rebuttal_example.png" alt="图片说明"></li>
+<li>回答的标题和W&#x2F;Q进行加粗表示，方便审稿人一眼知道回答的是ta提出来的第几个问题和是什么问题。这是因为审稿人审这篇论文可能是一两个月前，早忘记了自己当时提问的内容和对你论文的了解。</li>
+<li>不同审稿人所提出的共同问题的回复要一致。</li>
+<li>Rebuttal回答好了审稿人可能会提分，但是回答不好，审稿人大概率降分。</li>
+</ol>
+<h1 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h1><p><a href="https://pengsida.notion.site/rebuttal-af99ce47103e4917b6a5bd1fd4b3c022">怎么rebuttal</a></p>
+<p><a href="https://deviparikh.medium.com/how-we-write-rebuttals-dc84742fece1">How we write rebuttals</a></p>
+<p><a href="https://file.notion.so/f/f/952f5f87-b692-4249-a557-7f7ad0a77d56/6ff1ea4f-4a26-4434-9c48-6dd7e11e7ecd/Rebuttal%E8%AF%AD%E8%A8%80%E9%A3%8E%E6%A0%BC%E7%A4%BA%E4%BE%8B.pdf?table=block&id=35a3fe29-2ff1-8038-842f-dd7322e8de9e&spaceId=952f5f87-b692-4249-a557-7f7ad0a77d56&expirationTimestamp=1796637600000&signature=8drmw9ohYCAd5N49aHi0GaZ6JgbkUr5Abh8RSqVTWFw&downloadName=Rebuttal%E8%AF%AD%E8%A8%80%E9%A3%8E%E6%A0%BC%E7%A4%BA%E4%BE%8B.pdf">完整Rebuttal示例</a></p>
+]]></content>
+  </entry>
+<!-- end hexo post /2026/12/06/rebuttal/ -->
   
   
   
